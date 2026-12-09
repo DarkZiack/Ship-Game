@@ -8,7 +8,6 @@ public class meow3 {
 
         char[][] matriu = new char[4][4];
 
-        // Fill the board with water
         for (int i = 0; i < matriu.length; i++) {
             for (int j = 0; j < matriu[i].length; j++) {
                 matriu[i][j] = '~';
