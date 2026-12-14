@@ -15,8 +15,8 @@ public class meow3 {
         }
 
         // Hidden ship: random row and column
-        int shipRow = random.nextInt(4);
-        int shipCol = random.nextInt(4);
+        int shipRow = random.nextInt(5);
+        int shipCol = random.nextInt(5);
 
         int intents = 0;
         boolean guanyat = false;
